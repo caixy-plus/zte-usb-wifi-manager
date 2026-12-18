@@ -112,7 +112,7 @@ See [docs/validation/github-packages-and-qemu.md](docs/validation/github-package
 | `zte.host` | `192.168.0.1` | U30 Pro management host |
 | `zte.interface` | `usbwan` | OpenWrt netifd interface |
 | `zte.netdev` | `eth2` | USB network device |
-| `zte.adapter` | `auto` | Requires verified U30 Pro USB identity |
+| `zte.adapter` | `auto` | Default `adapter=auto` — loads `zte_u30` only after exact U30 Pro USB identification（默认 `adapter=auto`，仅在 USB 身份精确识别为 U30 Pro 后加载） |
 | `charging.enabled` | `1` | Enable smart-charging policy |
 | `charging.low_percent` | `30` | Low battery threshold (%) |
 | `charging.high_percent` | `80` | High battery threshold (%) |
